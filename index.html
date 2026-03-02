@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TO DO List</title> <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-container">
+            <img src="./images/logo_s.png" alt="Logo" id="logo">
+            <h2>Boris Zaygman</h2>
+            <h1>TO DO List</h1>
+        </div>
+        
+        <button id="theme-toggle">🌙 Dark Mode</button>
+    </header>
+
+    <main>
+        <div class="input-group">
+            <input type="text" id="todo-input" placeholder="New task...">
+            <input type="date" id="date-input">
+            <button id="add-btn">Add</button>
+        </div>
+
+        <div class="controls">
+            <button id="filter-all">All</button>
+            <button id="filter-active">In progress</button>
+            <button id="filter-completed">Ready</button>
+            <button id="sort-btn">Sort by date 📅</button>
+        </div>
+
+        <ul id="todo-list"></ul>
+    </main>
+
+    <footer>
+        <p>© 2025 Boris Zaygman. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

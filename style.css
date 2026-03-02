@@ -1,0 +1,451 @@
+
+:root {
+    --bg-color: #f4f4f9;
+    --container-bg: #ffffff;
+    --text-color: #333333;
+    --primary-color: #0fc7ec;
+    --delete-color: #e74c3c;
+    --border-color: #ddd;
+    --header-img: url(./images/222.jpeg);
+    --shadow: 10px 10px 10px rgba(201, 26, 149, 0.1);
+}
+
+body.dark-mode {
+    --bg-dark: url(./images/imagesm.jpeg);
+    --container-bg: #1e1e2e;
+    --bg-color: #11111b;
+    --text-color: #ffffff;
+    --border-color: #313244;
+    --shadow: 0 10px 25px rgba(0, 0, 0, 0.6);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #2563eb 0%, #06b6d4 60%, #4be6c4 100%);
+    background-attachment: fixed;
+    color: var(--text-color);
+    transition: background 0.3s, color 0.3s;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+body.dark-mode {
+    background: var(--bg-dark);
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+header {
+    position: relative;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px;
+    background-color: var(--container-bg);
+    background-image: var(--header-img);
+    box-shadow: var(--shadow);
+    gap: 15px;
+    border-radius: 20px;
+    margin: 20px;
+    overflow: hidden;
+}
+
+body.dark-mode header {
+    background-image: url(./images/pngtree-high-tech-background-picture-image_1133072.png);
+}
+
+h1 {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    margin: 0;
+    font-size: 40px;
+    text-align: center;
+    white-space: nowrap;
+    z-index: 1;
+}
+
+h2 {
+    position: relative;
+    left: auto;
+    font-size: 30px;
+    top: auto;
+    transform: none;
+    order: 2;
+    flex: 0 1 auto;
+}
+
+h2,h1 {
+    color: #1d83e2;
+}
+
+body.dark-mode h1,
+body.dark-mode h2 {
+    color: #ffffff;
+
+}
+
+.logo-container {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 10px;
+    flex: 0 1 auto;
+    order: 1;
+}
+
+#logo {
+    height: 80px;
+    width: auto;
+    object-fit: contain;
+}
+
+#theme-toggle {
+    background: none;
+    border: 1px solid var(--border-color);
+    padding: 8px 15px;
+    cursor: pointer;
+    border-radius: 20px;
+    color: var(--text-color);
+    transition: 0.3s;
+    white-space: nowrap;
+    font-size: 0.95em;
+    order: 3;
+    flex: 0 1 auto;
+}
+
+#theme-toggle:hover {
+    background-color: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}
+
+main {
+    max-width: 800px;
+    width: 100%;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: var(--container-bg);
+    background-image: var(--header-img);
+    background-repeat: no-repeat;
+    background-position: bottom center;
+    background-size: contain;
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    flex: 1;
+    overflow: hidden;
+}
+
+body.dark-mode main {
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    background-image: none;
+    box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+}
+
+.input-group {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input[type="text"],
+input[type="date"] {
+    padding: 12px;
+    border: 1px solid var(--border-color);
+    border-radius: 5px;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+body.dark-mode input[type="text"],
+body.dark-mode input[type="date"] {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    border-color: var(--border-color);
+}
+
+#todo-input {
+    flex-grow: 1;
+}
+
+#add-btn {
+    padding: 12px 25px;
+    background-color: var(--primary-color);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+#add-btn:hover {
+    opacity: 0.9;
+}
+body.dark-mode #add-btn {
+    background-color: #144f7e;
+}
+body.dark-mode #add-btn:hover {
+ background-color: #1b618f;
+}
+.controls {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.controls button {
+    padding: 8px 15px;
+    border: 1px solid var(--border-color);
+    background: var(--bg-color);
+    color: var(--text-color);
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+body.dark-mode .controls button {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    border-color: var(--border-color);
+}
+
+body.dark-mode .controls button:hover {
+    background-color: var(--border-color);
+}
+
+.controls button.active {
+    background-color: var(--primary-color);
+    color: white;
+    border-color: var(--primary-color);
+}
+body.dark-mode .controls button.active {
+    background-color: #144f7e;
+    color: white;
+    border-color: var(--primary-color);
+}
+
+ul {
+    list-style: none;
+}
+
+.task-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+    border-bottom: 1px solid var(--border-color);
+    animation: fadeIn 0.3s;
+}
+
+.task-item:last-child {
+    border-bottom: none;
+}
+
+.task-item.completed span {
+    text-decoration: line-through;
+    color: #888;
+}
+
+body.dark-mode .task-item.completed span {
+    color: #7cc46c;
+}
+
+body.dark-mode .task-item span {
+    color: var(--text-color);
+}
+
+.task-info {
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+
+.task-date {
+    font-size: 0.85em;
+    color: #888;
+}
+
+body.dark-mode .task-date {
+    color: #bac2de;
+}
+
+.delete-btn {
+    background-color: transparent;
+    color: var(--delete-color);
+    border: 2px solid var(--delete-color);
+    padding: 5px 10px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.delete-btn:hover {
+    background-color: var(--delete-color);
+    color: white;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    font-size: 0.9em;
+    color: #888;
+    margin: 20px;
+    border-radius: 20px;
+    background-color: var(--container-bg);
+    box-shadow: var(--shadow);
+}
+
+body.dark-mode footer {
+    color: #bac2de;
+    background-image: url(./images/pngtree-high-tech-background-picture-image_1133072.png);
+}
+
+#author-name {
+    font-weight: bold;
+    color: var(--primary-color);
+}
+
+.task-content {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+input[type="checkbox"] {
+    transform: scale(1.5);
+    cursor: pointer;
+}
+
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 15px;
+        flex-wrap: wrap;
+        justify-content: space-between;
+    }
+
+    h1 {
+        font-size: 1.2em;
+        width: 100%;
+        position: relative;
+        left: auto;
+        top: auto;
+        transform: none;
+        order: 3;
+        padding: 10px 0;
+    }
+
+    .logo-container {
+        order: 1;
+        flex: 1 1 auto;
+    }
+
+    #logo {
+        height: 50px;
+    }
+
+    #theme-toggle {
+        order: 2;
+        flex: 1 1 auto;
+        text-align: right;
+    }
+
+    main {
+        margin: 20px auto;
+        padding: 15px;
+        max-width: 95%;
+    }
+
+    .input-group {
+        flex-direction: column;
+    }
+
+    input[type="text"],
+    input[type="date"] {
+        width: 100%;
+    }
+
+    #add-btn {
+        width: 100%;
+    }
+
+    .controls {
+        flex-direction: column;
+    }
+
+    .controls button {
+        width: 100%;
+        padding: 10px 15px;
+    }
+
+    .task-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 12px;
+    }
+
+    .task-content {
+        width: 100%;
+    }
+
+    .delete-btn {
+        align-self: flex-end;
+    }
+
+    footer {
+        padding: 15px;
+        font-size: 0.85em;
+    }
+}
+
+@media (max-width: 768px) and (min-width: 601px) {
+    header {
+        padding: 15px;
+    }
+
+    h1 {
+        font-size: 1.5em;
+    }
+
+    #logo {
+        height: 55px;
+    }
+
+    main {
+        margin: 30px auto;
+        max-width: 90%;
+    }
+
+    .controls {
+        flex-wrap: wrap;
+    }
+
+    .controls button {
+        flex: 1 1 calc(50% - 10px);
+    }
+}
